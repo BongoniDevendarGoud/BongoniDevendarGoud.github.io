@@ -36,7 +36,7 @@ const portfolioProjects = [
       { tech: "Schema RAG", why: "Augments prompt context with table definitions, column semantics, and business glossary metrics." },
       { tech: "Microsoft Fabric", why: "Direct integration with OneLake and Fabric Warehouse analytical endpoints." }
     ],
-    github: "https://github.com",
+    github: "https://github.com/BongoniDevendarGoud",
     category: "ai"
   },
   {
@@ -71,7 +71,7 @@ const portfolioProjects = [
       { tech: "PySpark & Dataflow Gen2", why: "Applied robust data cleansing, validation, null handling, and deduplication." },
       { tech: "Star Schema & Power BI", why: "Designed fact and dimension tables loaded into Fabric Warehouse for sub-second DAX querying." }
     ],
-    github: "https://github.com",
+    github: "https://github.com/BongoniDevendarGoud",
     category: "fabric"
   },
   {
@@ -100,7 +100,7 @@ const portfolioProjects = [
       { tech: "Eventhouse / KQL", why: "High-concurrency indexing and sub-second querying of streaming time-series event data." },
       { tech: "Power BI Real-Time", why: "Live operational telemetry for ride demand, surge metrics, and fleet performance." }
     ],
-    github: "https://github.com",
+    github: "https://github.com/BongoniDevendarGoud",
     category: "streaming"
   },
   {
@@ -130,7 +130,7 @@ const portfolioProjects = [
       { tech: "PySpark", why: "Distributed parallel processing for error classification, log parsing, and time-window aggregations." },
       { tech: "Power BI", why: "Direct Lake connectivity for zero-refresh-lag network operations and outage alerting." }
     ],
-    github: "https://github.com",
+    github: "https://github.com/BongoniDevendarGoud",
     category: "fabric"
   }
 ];

@@ -2,7 +2,7 @@
 BONGONI DEVENDAR GOUD
 Aspiring Data Engineer — Microsoft Fabric — Azure — PySpark — SQL
 Warangal, Telangana, India | +91-7569208544 | goudd461@gmail.com
-LinkedIn: https://linkedin.com | GitHub: https://github.com | X: https://x.com/goudd461
+LinkedIn: https://linkedin.com | GitHub: https://github.com/BongoniDevendarGoud | X: https://x.com/goudd461
 ================================================================================
 
 PROFESSIONAL SUMMARY
