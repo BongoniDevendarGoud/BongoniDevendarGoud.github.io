@@ -1,4 +1,4 @@
-# Anna | Data Engineering × AI Portfolio
+# Devendar Goud | Data Engineering × AI Portfolio
 
 A modern, responsive, production-oriented portfolio designed to showcase skills, engineering projects, and the flagship **AI Data Agent** system.
 
